@@ -1,0 +1,357 @@
+[
+ {
+  "id": "slides",
+  "name": "Google Slides",
+  "url": "https://ssl.gstatic.com/docs/presentations/images/favicon5.ico"
+ },
+ {
+  "id": "sheets",
+  "name": "Google Sheets",
+  "url": "https://ssl.gstatic.com/docs/spreadsheets/favicon3.ico"
+ },
+ {
+  "id": "forms",
+  "name": "Google Forms",
+  "url": "https://www.google.com/s2/favicons?sz=64&domain_url=https://docs.google.com/forms/"
+ },
+ {
+  "id": "scholar",
+  "name": "Google Scholar",
+  "url": "https://www.google.com/s2/favicons?sz=64&domain=scholar.google.com"
+ },
+ {
+  "id": "meet",
+  "name": "Google Meet",
+  "url": "https://www.google.com/s2/favicons?sz=64&domain=meet.google.com"
+ },
+ {
+  "id": "calendar",
+  "name": "Google Calendar",
+  "url": "https://calendar.google.com/googlecalendar/images/favicons_2020q4/calendar_31.ico"
+ },
+ {
+  "id": "gmail",
+  "name": "Gmail",
+  "url": "https://ssl.gstatic.com/ui/v1/icons/mail/favicon.ico"
+ },
+ {
+  "id": "translate",
+  "name": "Google Translate",
+  "url": "https://www.google.com/s2/favicons?sz=64&domain=translate.google.com"
+ },
+ {
+  "id": "khan",
+  "name": "Khan Academy",
+  "url": "https://www.google.com/s2/favicons?sz=64&domain=khanacademy.org"
+ },
+ {
+  "id": "quizlet",
+  "name": "Quizlet",
+  "url": "https://www.google.com/s2/favicons?sz=64&domain=quizlet.com"
+ },
+ {
+  "id": "kahoot",
+  "name": "Kahoot!",
+  "url": "https://www.google.com/s2/favicons?sz=64&domain=kahoot.com"
+ },
+ {
+  "id": "duolingo",
+  "name": "Duolingo",
+  "url": "https://www.google.com/s2/favicons?sz=64&domain=duolingo.com"
+ },
+ {
+  "id": "pearson",
+  "name": "Pearson",
+  "url": "https://www.google.com/s2/favicons?sz=64&domain=pearson.com"
+ },
+ {
+  "id": "moodle",
+  "name": "Moodle",
+  "url": "https://www.google.com/s2/favicons?sz=64&domain=moodle.org"
+ },
+ {
+  "id": "coursera",
+  "name": "Coursera",
+  "url": "https://www.google.com/s2/favicons?sz=64&domain=coursera.org"
+ },
+ {
+  "id": "edx",
+  "name": "edX",
+  "url": "https://www.google.com/s2/favicons?sz=64&domain=edx.org"
+ },
+ {
+  "id": "udemy",
+  "name": "Udemy",
+  "url": "https://www.google.com/s2/favicons?sz=64&domain=udemy.com"
+ },
+ {
+  "id": "codecademy",
+  "name": "Codecademy",
+  "url": "https://www.google.com/s2/favicons?sz=64&domain=codecademy.com"
+ },
+ {
+  "id": "scratch",
+  "name": "Scratch",
+  "url": "https://www.google.com/s2/favicons?sz=64&domain=scratch.mit.edu"
+ },
+ {
+  "id": "freecodecamp",
+  "name": "freeCodeCamp",
+  "url": "https://www.google.com/s2/favicons?sz=64&domain=freecodecamp.org"
+ },
+ {
+  "id": "w3",
+  "name": "W3Schools",
+  "url": "https://www.google.com/s2/favicons?sz=64&domain=w3schools.com"
+ },
+ {
+  "id": "grammarly",
+  "name": "Grammarly",
+  "url": "https://www.google.com/s2/favicons?sz=64&domain=grammarly.com"
+ },
+ {
+  "id": "symbolab",
+  "name": "Symbolab",
+  "url": "https://www.google.com/s2/favicons?sz=64&domain=symbolab.com"
+ },
+ {
+  "id": "zoom",
+  "name": "Zoom",
+  "url": "https://www.google.com/s2/favicons?sz=64&domain=zoom.us"
+ },
+ {
+  "id": "teams",
+  "name": "Microsoft Teams",
+  "url": "https://www.google.com/s2/favicons?sz=64&domain=teams.microsoft.com"
+ },
+ {
+  "id": "anki",
+  "name": "Anki",
+  "url": "https://www.google.com/s2/favicons?sz=64&domain=apps.ankiweb.net"
+ },
+ {
+  "id": "arxiv",
+  "name": "arXiv",
+  "url": "https://www.google.com/s2/favicons?sz=64&domain=arxiv.org"
+ },
+ {
+  "id": "github",
+  "name": "GitHub",
+  "url": "https://www.google.com/s2/favicons?sz=64&domain=github.com"
+ },
+ {
+  "id": "slack",
+  "name": "Slack",
+  "url": "https://www.google.com/s2/favicons?sz=64&domain=slack.com"
+ },
+ {
+  "id": "notion",
+  "name": "Notion",
+  "url": "https://www.google.com/s2/favicons?sz=64&domain=notion.so"
+ },
+ {
+  "id": "discord",
+  "name": "Discord",
+  "url": "https://www.google.com/s2/favicons?sz=64&domain=discord.com"
+ },
+ {
+  "id": "reddit",
+  "name": "Reddit",
+  "url": "https://www.google.com/s2/favicons?sz=64&domain=reddit.com"
+ },
+ {
+  "id": "spotify",
+  "name": "Spotify",
+  "url": "https://www.google.com/s2/favicons?sz=64&domain=spotify.com"
+ },
+ {
+  "id": "figma",
+  "name": "Figma",
+  "url": "https://www.google.com/s2/favicons?sz=64&domain=figma.com"
+ },
+ {
+  "id": "canva",
+  "name": "Canva",
+  "url": "https://www.google.com/s2/favicons?sz=64&domain=canva.com"
+ },
+ {
+  "id": "stackoverflow",
+  "name": "Stack Overflow",
+  "url": "https://www.google.com/s2/favicons?sz=64&domain=stackoverflow.com"
+ },
+ {
+  "id": "trello",
+  "name": "Trello",
+  "url": "https://www.google.com/s2/favicons?sz=64&domain=trello.com"
+ },
+ {
+  "id": "youtube",
+  "name": "YouTube",
+  "url": "https://www.google.com/s2/favicons?sz=64&domain=youtube.com"
+ },
+ {
+  "id": "duckduckgo",
+  "name": "DuckDuckGo",
+  "url": "https://www.google.com/s2/favicons?sz=64&domain=duckduckgo.com"
+ },
+ {
+  "id": "codepen",
+  "name": "CodePen",
+  "url": "https://www.google.com/s2/favicons?sz=64&domain=codepen.io"
+ },
+ {
+  "id": "replit",
+  "name": "Replit",
+  "url": "https://www.google.com/s2/favicons?sz=64&domain=replit.com"
+ },
+ {
+  "id": "amazon",
+  "name": "Amazon",
+  "url": "https://www.google.com/s2/favicons?sz=64&domain=amazon.com"
+ },
+ {
+  "id": "icloud",
+  "name": "iCloud",
+  "url": "https://www.google.com/s2/favicons?sz=64&domain=icloud.com"
+ },
+ {
+  "id": "clever",
+  "name": "Clever",
+  "url": "https://www.google.com/s2/favicons?sz=64&domain=clever.com"
+ },
+ {
+  "id": "amplify",
+  "name": "Amplify",
+  "url": "https://www.google.com/s2/favicons?sz=64&domain=learning.amplify.com"
+ },
+ {
+  "id": "mcgraw",
+  "name": "McGraw Hill",
+  "url": "https://www.google.com/s2/favicons?sz=64&domain=mheducation.com"
+ },
+ {
+  "id": "schoology",
+  "name": "Schoology",
+  "url": "https://www.google.com/s2/favicons?sz=64&domain=schoology.com"
+ },
+ {
+  "id": "edpuzzle",
+  "name": "Edpuzzle",
+  "url": "https://www.google.com/s2/favicons?sz=64&domain=edpuzzle.com"
+ },
+ {
+  "id": "ixl",
+  "name": "IXL",
+  "url": "https://www.google.com/s2/favicons?sz=64&domain=ixl.com"
+ },
+ {
+  "id": "deltamath",
+  "name": "DeltaMath",
+  "url": "https://www.google.com/s2/favicons?sz=64&domain=deltamath.com"
+ },
+ {
+  "id": "nearpod",
+  "name": "Nearpod",
+  "url": "https://www.google.com/s2/favicons?sz=64&domain=nearpod.com"
+ },
+ {
+  "id": "powerschool",
+  "name": "PowerSchool",
+  "url": "https://www.google.com/s2/favicons?sz=64&domain=powerschool.com"
+ },
+ {
+  "id": "infinitecampus",
+  "name": "Infinite Campus",
+  "url": "https://www.google.com/s2/favicons?sz=64&domain=infinitecampus.com"
+ },
+ {
+  "id": "newsela",
+  "name": "Newsela",
+  "url": "https://www.google.com/s2/favicons?sz=64&domain=newsela.com"
+ },
+ {
+  "id": "quill",
+  "name": "Quill",
+  "url": "https://www.google.com/s2/favicons?sz=64&domain=quill.org"
+ },
+ {
+  "id": "merriamwebster",
+  "name": "Merriam-Webster",
+  "url": "https://www.google.com/s2/favicons?sz=64&domain=merriam-webster.com"
+ },
+ {
+  "id": "geogebra",
+  "name": "GeoGebra",
+  "url": "https://www.google.com/s2/favicons?sz=64&domain=geogebra.org"
+ },
+ {
+  "id": "prodigy",
+  "name": "Prodigy",
+  "url": "https://www.google.com/s2/favicons?sz=64&domain=prodigygame.com"
+ },
+ {
+  "id": "blooket",
+  "name": "Blooket",
+  "url": "https://www.google.com/s2/favicons?sz=64&domain=blooket.com"
+ },
+ {
+  "id": "gimkit",
+  "name": "Gimkit",
+  "url": "https://www.google.com/s2/favicons?sz=64&domain=gimkit.com"
+ },
+ {
+  "id": "quizizz",
+  "name": "Quizizz",
+  "url": "https://www.google.com/s2/favicons?sz=64&domain=quizizz.com"
+ },
+ {
+  "id": "brainpop",
+  "name": "BrainPOP",
+  "url": "https://www.google.com/s2/favicons?sz=64&domain=brainpop.com"
+ },
+ {
+  "id": "ck12",
+  "name": "CK-12",
+  "url": "https://www.google.com/s2/favicons?sz=64&domain=ck12.org"
+ },
+ {
+  "id": "microsoft365",
+  "name": "Microsoft 365",
+  "url": "https://www.google.com/s2/favicons?sz=64&domain=microsoft365.com"
+ },
+ {
+  "id": "outlook",
+  "name": "Outlook",
+  "url": "https://www.google.com/s2/favicons?sz=64&domain=outlook.com"
+ },
+ {
+  "id": "word",
+  "name": "Word",
+  "url": "https://www.google.com/s2/favicons?sz=64&domain=word.cloud.microsoft"
+ },
+ {
+  "id": "excel",
+  "name": "Excel",
+  "url": "https://www.google.com/s2/favicons?sz=64&domain=excel.cloud.microsoft"
+ },
+ {
+  "id": "powerpoint",
+  "name": "PowerPoint",
+  "url": "https://www.google.com/s2/favicons?sz=64&domain=powerpoint.cloud.microsoft"
+ },
+ {
+  "id": "onedrive",
+  "name": "OneDrive",
+  "url": "https://www.google.com/s2/favicons?sz=64&domain=onedrive.live.com"
+ },
+ {
+  "id": "bing",
+  "name": "Bing",
+  "url": "https://www.google.com/s2/favicons?sz=64&domain=bing.com"
+ },
+ {
+  "id": "vscode",
+  "name": "Visual Studio Code",
+  "url": "https://www.google.com/s2/favicons?sz=64&domain=code.visualstudio.com"
+ }
+]

@@ -1,0 +1,20 @@
+name: Get tab icons
+on:
+  workflow_dispatch:
+  push:
+    paths: [tools/get_icons.py, tools/icons.json, .github/workflows/get-icons.yml]
+permissions:
+  contents: write
+jobs:
+  icons:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/get_icons.py
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add icons
+          git diff --cached --quiet || git commit -m "Add downloaded tab icons"
+          git pull --rebase
+          git push
